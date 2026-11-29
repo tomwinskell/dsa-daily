@@ -180,6 +180,11 @@
       "assignedOn": "2026-11-28",
       "solvedOn": null,
       "attempts": []
+    },
+    "025-minimum-window-substring": {
+      "assignedOn": "2026-11-29",
+      "solvedOn": null,
+      "attempts": []
     }
   }
 }

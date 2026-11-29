@@ -1,0 +1,10 @@
+{
+  "order": 25,
+  "lc": 76,
+  "title": "Minimum Window Substring",
+  "slug": "minimum-window-substring",
+  "difficulty": "Hard",
+  "topic": "Strings",
+  "id": "025-minimum-window-substring",
+  "url": "https://leetcode.com/problems/minimum-window-substring/"
+}
