@@ -185,6 +185,11 @@
       "assignedOn": "2026-11-29",
       "solvedOn": null,
       "attempts": []
+    },
+    "026-longest-palindromic-substring": {
+      "assignedOn": "2026-11-30",
+      "solvedOn": null,
+      "attempts": []
     }
   }
 }
