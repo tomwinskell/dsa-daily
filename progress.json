@@ -190,6 +190,11 @@
       "assignedOn": "2026-11-30",
       "solvedOn": null,
       "attempts": []
+    },
+    "027-palindromic-substrings": {
+      "assignedOn": "2026-12-01",
+      "solvedOn": null,
+      "attempts": []
     }
   }
 }

@@ -1,0 +1,10 @@
+{
+  "order": 27,
+  "lc": 647,
+  "title": "Palindromic Substrings",
+  "slug": "palindromic-substrings",
+  "difficulty": "Medium",
+  "topic": "Strings",
+  "id": "027-palindromic-substrings",
+  "url": "https://leetcode.com/problems/palindromic-substrings/"
+}
