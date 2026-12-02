@@ -195,6 +195,11 @@
       "assignedOn": "2026-12-01",
       "solvedOn": null,
       "attempts": []
+    },
+    "028-binary-search": {
+      "assignedOn": "2026-12-02",
+      "solvedOn": null,
+      "attempts": []
     }
   }
 }
