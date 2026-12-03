@@ -200,6 +200,11 @@
       "assignedOn": "2026-12-02",
       "solvedOn": null,
       "attempts": []
+    },
+    "029-find-minimum-in-rotated-sorted-array": {
+      "assignedOn": "2026-12-03",
+      "solvedOn": null,
+      "attempts": []
     }
   }
 }
