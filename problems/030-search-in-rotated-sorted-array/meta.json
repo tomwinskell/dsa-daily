@@ -1,0 +1,10 @@
+{
+  "order": 30,
+  "lc": 33,
+  "title": "Search in Rotated Sorted Array",
+  "slug": "search-in-rotated-sorted-array",
+  "difficulty": "Medium",
+  "topic": "Binary Search",
+  "id": "030-search-in-rotated-sorted-array",
+  "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/"
+}

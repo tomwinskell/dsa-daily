@@ -205,6 +205,11 @@
       "assignedOn": "2026-12-03",
       "solvedOn": null,
       "attempts": []
+    },
+    "030-search-in-rotated-sorted-array": {
+      "assignedOn": "2026-12-04",
+      "solvedOn": null,
+      "attempts": []
     }
   }
 }
