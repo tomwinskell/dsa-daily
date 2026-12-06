@@ -215,6 +215,11 @@
       "assignedOn": "2026-12-05",
       "solvedOn": null,
       "attempts": []
+    },
+    "032-time-based-key-value-store": {
+      "assignedOn": "2026-12-06",
+      "solvedOn": null,
+      "attempts": []
     }
   }
 }

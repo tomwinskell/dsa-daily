@@ -1,0 +1,10 @@
+{
+  "order": 32,
+  "lc": 981,
+  "title": "Time Based Key-Value Store",
+  "slug": "time-based-key-value-store",
+  "difficulty": "Medium",
+  "topic": "Binary Search",
+  "id": "032-time-based-key-value-store",
+  "url": "https://leetcode.com/problems/time-based-key-value-store/"
+}
