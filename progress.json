@@ -220,6 +220,11 @@
       "assignedOn": "2026-12-06",
       "solvedOn": null,
       "attempts": []
+    },
+    "033-median-of-two-sorted-arrays": {
+      "assignedOn": "2026-12-07",
+      "solvedOn": null,
+      "attempts": []
     }
   }
 }

@@ -1,0 +1,10 @@
+{
+  "order": 33,
+  "lc": 4,
+  "title": "Median of Two Sorted Arrays",
+  "slug": "median-of-two-sorted-arrays",
+  "difficulty": "Hard",
+  "topic": "Binary Search",
+  "id": "033-median-of-two-sorted-arrays",
+  "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/"
+}
