@@ -1,0 +1,10 @@
+{
+  "order": 35,
+  "lc": 21,
+  "title": "Merge Two Sorted Lists",
+  "slug": "merge-two-sorted-lists",
+  "difficulty": "Easy",
+  "topic": "Linked List",
+  "id": "035-merge-two-sorted-lists",
+  "url": "https://leetcode.com/problems/merge-two-sorted-lists/"
+}

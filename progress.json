@@ -230,6 +230,11 @@
       "assignedOn": "2026-12-08",
       "solvedOn": null,
       "attempts": []
+    },
+    "035-merge-two-sorted-lists": {
+      "assignedOn": "2026-12-09",
+      "solvedOn": null,
+      "attempts": []
     }
   }
 }
